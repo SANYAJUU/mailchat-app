@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/mailchat-app/static/css/main.e6c13ad2.css",
-    "main.js": "/mailchat-app/static/js/main.37798689.js",
+    "main.js": "/mailchat-app/static/js/main.0930ee52.js",
     "static/js/453.38a3abd7.chunk.js": "/mailchat-app/static/js/453.38a3abd7.chunk.js",
     "index.html": "/mailchat-app/index.html",
     "main.e6c13ad2.css.map": "/mailchat-app/static/css/main.e6c13ad2.css.map",
-    "main.37798689.js.map": "/mailchat-app/static/js/main.37798689.js.map",
+    "main.0930ee52.js.map": "/mailchat-app/static/js/main.0930ee52.js.map",
     "453.38a3abd7.chunk.js.map": "/mailchat-app/static/js/453.38a3abd7.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.37798689.js"
+    "static/js/main.0930ee52.js"
   ]
 }
